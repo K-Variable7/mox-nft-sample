@@ -1,0 +1,43 @@
+[project]
+src = "src"
+out = "out"
+dot_env = ".env"
+name = "moccasin_project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["snekmate"]
+
+[networks.pyevm]
+is_zksync = false
+
+[networks.anvil]
+url = "http://127.0.0.1:8545"
+prompt_live = false
+default_account_name = "anvil2"
+save_to_db = true
+chain_id = 31337
+
+[networks.tenderly-sepolia]
+url = "$TENDERLY_RPC_URL"
+chain_id = 111555111
+default_account_name = "test1"
+save_to_db = false
+
+[networks.sepolia]
+url = "$SEPOLIA_RPC_URL"
+chain_id = 11155111
+default_account_name = "import"
+save_to_db = false
+explorer_uri = "https://eth-sepolia.blockscout.com/"
+explorer_type = "blockscout"
+
+[networks.zksync-sepolia]
+url = "http://0.0.0.0:8011"
+chain_id = 260
+default_account_name = "anvil1"
+is_zksync = true
+
+
+# You can view all configuration options at https://cyfrin.github.io/moccasin/all_moccasin_toml_parameters.html

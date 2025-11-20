@@ -1,0 +1,11 @@
+{
+    "name": "PUG",
+    "description": "An adorable PUG pup!",
+    "image": "dweb.link/ipfs/QmUPjADFGEKmfohdTaNcWhp7VGk26h5jXDA7v3VtTnTLcW",
+    "attributes": [
+        {
+            "trait_type": "Cuteness",
+            "value": 100
+        }
+    ]
+}   
